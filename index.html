@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Manager Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>📊 Project Manager Dashboard</h1>
+  </header>
+
+  <main>
+    <!-- Tasks Section -->
+    <section id="tasks">
+      <h2>Tasks</h2>
+      <ul id="task-list"></ul>
+      <input type="text" id="task-input" placeholder="Add new task...">
+      <button onclick="addTask()">Add Task</button>
+    </section>
+
+    <!-- Charts Section -->
+    <section id="charts">
+      <h2>Charts</h2>
+      <canvas id="taskChart"></canvas>
+    </section>
+
+    <!-- Analytics Section -->
+    <section id="analytics">
+      <h2>Analytics</h2>
+      <div id="analytics-data">
+        <p>Total Tasks: <span id="total-tasks">0</span></p>
+        <p>Completed Tasks: <span id="completed-tasks">0</span></p>
+      </div>
+    </section>
+
+    <!-- Storage Section -->
+    <section id="storage">
+      <h2>Storage</h2>
+      <button onclick="saveTasks()">Save Tasks</button>
+      <button onclick="loadTasks()">Load Tasks</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
